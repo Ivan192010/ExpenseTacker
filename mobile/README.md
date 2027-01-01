@@ -38,7 +38,7 @@ PC's LAN IP, or the Railway URL.
    `"EXPO_PUBLIC_API_URL": "https://<your-service>.up.railway.app"`
 2. Run these once: `npx eas-cli@latest login`, then `npx eas-cli@latest init` to create the Expo project
    and write its id into app.json.
-3. Build: `npm run build:apk`, which runs `eas build -p android --profile preview`.
+3. Build: `npm run build:apk`, which runs `npx eas-cli@latest build -p android --profile preview`.
 4. When the build finishes, EAS shows a link and a QR code. Open it on both phones and install the
    `.apk`. You may need to allow installs from your browser.
 
