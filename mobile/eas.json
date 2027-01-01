@@ -10,7 +10,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://YOUR-SERVICE.up.railway.app"
+        "EXPO_PUBLIC_API_URL": "https://expensetacker-production.up.railway.app"
       }
     },
     "production": {
@@ -19,7 +19,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://YOUR-SERVICE.up.railway.app"
+        "EXPO_PUBLIC_API_URL": "https://expensetacker-production.up.railway.app"
       }
     }
   }
